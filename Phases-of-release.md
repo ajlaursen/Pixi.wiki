@@ -8,13 +8,14 @@ Phase 1: MVP
 Phase 2: Social Media Integration
 * Search By Tag
 * Like functionality
-* View other's account
+* View other's accounts
 * Report flags and Moderator account for reviewing
 * Top liked photos populate home page first
 * Statistic page for users
 * Photo information editing/adding tags and tag limits
 * Account recovery and more secure email attachment to site. (Confirm your email)
 * Re add links to external art platforms
+* Watermarks for unpurchased photos
 
 Phase 2.5: Optimizing code
 * Finalize necessary models for the DB
