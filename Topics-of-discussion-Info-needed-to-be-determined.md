@@ -20,4 +20,9 @@ How do we prevent numerous bot accounts trying to upload spam to unsuspecting pe
 Are we allowing edited photography on the website?
 How much editing are we allowing?
 Are we allowing digital art?
-Are we allowing animated gifs?
+Are we allowing animated gifs? Slow the website down a ton
+Did we want to eventually allow people to sell prints, posters, framed portraits? 
+
+### Other
+Are we all going to be forced to relocate? 
+Did we want to get us an office at some point?
